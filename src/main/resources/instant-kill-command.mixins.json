@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "com.fmg1925.instantkillcommand.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"KillCommandMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

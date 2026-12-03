@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "instant-kill-command",
+	"version": "${version}",
+	"name": "Instant Kill Command",
+	"description": "Bypasses entity death animation when using /kill command",
+	"authors": [
+		"fmg1925"
+	],
+	"contact": {
+		"homepage": "https://github.com/fmg1925",
+		"sources": "https://github.com/fmg1925"
+	},
+	"license": "GPL-3.0",
+	"icon": "assets/instant-kill-command/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.fmg1925.instantkillcommand.InstantKillCommand"
+		]
+	},
+	"mixins": [
+		"instant-kill-command.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.15",
+		"minecraft": ">=26.3",
+		"java": ">=25"
+	}
+}
